@@ -1,0 +1,3 @@
+20250309-170156 | Filters: [32, 64, 128] | Dropout: 0.5 | LR: 0.001 | SE: False | Time: 12633.93 sec
+20250309-200321 | Filters: [32, 64, 128] | Dropout: 0.5 | LR: 0.001 | SE: True | Time: 5632.27 sec
+20250309-212815 | Dropout: 0.5 | LR: 0.001 | Time: 1264.66 sec
